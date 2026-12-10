@@ -1,0 +1,28 @@
+{
+  "title": "FaceID Attendance",
+  "slug": "faceid",
+  "status": "Personal project · Active",
+  "featured": true,
+  "order": 2,
+  "summary": "AI face-recognition attendance that turns existing CCTV cameras into a touch-free attendance and movement system.",
+  "problem": "Card and fingerprint attendance is slow, easy to cheat and unhygienic, while offices already have cameras that sit unused.",
+  "role": "Creator: computer vision, backend and web console",
+  "stack": [
+    "Python",
+    "FastAPI",
+    "OpenCV",
+    "YuNet",
+    "SFace",
+    "SQL Server",
+    "PostgreSQL"
+  ],
+  "results": "Live camera grid with face boxes, anti-spoofing, counting lines, review queue and payroll sync.",
+  "cover": "",
+  "githubUrl": "",
+  "liveUrl": "",
+  "videoUrl": "",
+  "type": "Tool",
+  "metrics": [],
+  "gallery": [],
+  "body": ""
+}

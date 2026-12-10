@@ -1,0 +1,28 @@
+{
+  "title": "IT Operations Platform",
+  "slug": "itops",
+  "status": "Personal project",
+  "featured": true,
+  "order": 1,
+  "summary": "One web app for an IT department's daily work: service desk, assets with QR labels, people lifecycle, licences, vendors, security and a hash-chained audit log.",
+  "problem": "IT teams juggle many disconnected tools for tickets, assets, onboarding and compliance, so work gets lost and nothing is auditable.",
+  "role": "Architect and full-stack developer",
+  "stack": [
+    "Django",
+    "HTMX",
+    "PostgreSQL",
+    "Celery",
+    "Redis",
+    "Tailwind CSS",
+    "Docker"
+  ],
+  "results": "Covers 11 milestones of features with role-based access, 2FA for admins and an immutable audit trail.",
+  "cover": "",
+  "githubUrl": "",
+  "liveUrl": "",
+  "videoUrl": "",
+  "type": "Tool",
+  "metrics": [],
+  "gallery": [],
+  "body": ""
+}

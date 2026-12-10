@@ -1,0 +1,24 @@
+{
+  "title": "Printer Fleet Modernization (Ricoh)",
+  "slug": "printers",
+  "status": "Completed",
+  "featured": false,
+  "order": 6,
+  "summary": "Assessed departmental printing needs, selected suitable Ricoh models, deployed and configured network printers, and trained users for smooth adoption.",
+  "problem": "",
+  "role": "Assessment, rollout and training",
+  "stack": [
+    "Ricoh",
+    "Network Printing",
+    "User Training"
+  ],
+  "results": "",
+  "cover": "",
+  "githubUrl": "",
+  "liveUrl": "",
+  "videoUrl": "",
+  "type": "Infrastructure",
+  "metrics": [],
+  "gallery": [],
+  "body": ""
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "IT infrastructure setup",
+    "summary": "Plan and build the servers, storage, backup and end-user setup a growing office or factory needs.",
+    "includes": ["Windows Server and Active Directory", "Synology NAS storage and backup", "Microsoft 365 rollout", "Documentation and SOPs"],
+    "icon": "server"
+  },
+  {
+    "title": "Network design (MikroTik & Cisco)",
+    "summary": "Fast, stable and secure networks with clear documentation, from a single office to multi-site.",
+    "includes": ["LAN, Wi-Fi and VLAN design", "Dual-WAN failover and VPN", "Firewall and access policy", "Health check of an existing network"],
+    "icon": "network"
+  },
+  {
+    "title": "MIS dashboards & reporting",
+    "summary": "Turn ERP and HR data into KPI dashboards and management reports that drive decisions.",
+    "includes": ["KPI definition with management", "Excel and SQL reporting", "ERP and HRMS data cleanup", "Automated recurring reports"],
+    "icon": "chart"
+  },
+  {
+    "title": "IT & AI training",
+    "summary": "Hands-on training for IT teams and staff, from networking basics to using AI tools at work.",
+    "includes": ["Networking and MikroTik labs", "Microsoft 365 and security awareness", "Practical AI tools for office work", "Custom workshops for your team"],
+    "icon": "teach"
+  }
+]

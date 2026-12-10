@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Cisco (CCNA)",
+    "category": "Networking"
+  },
+  {
+    "name": "MikroTik (MTCNA · MTCRE)",
+    "category": "Networking"
+  },
+  {
+    "name": "LAN / WAN / Wi-Fi",
+    "category": "Networking"
+  },
+  {
+    "name": "VLAN · Routing · VPN",
+    "category": "Networking"
+  },
+  {
+    "name": "Windows Server",
+    "category": "Systems & Cloud"
+  },
+  {
+    "name": "Active Directory",
+    "category": "Systems & Cloud"
+  },
+  {
+    "name": "Hyper-V",
+    "category": "Systems & Cloud"
+  },
+  {
+    "name": "Microsoft 365",
+    "category": "Systems & Cloud"
+  },
+  {
+    "name": "Microsoft Azure (AZ-104)",
+    "category": "Systems & Cloud"
+  },
+  {
+    "name": "Synology NAS · Backup / DR",
+    "category": "Security & Storage"
+  },
+  {
+    "name": "CCTV · NVR / DVR",
+    "category": "Security & Storage"
+  },
+  {
+    "name": "Access Control",
+    "category": "Security & Storage"
+  },
+  {
+    "name": "Cyber Security / IT Security",
+    "category": "Security & Storage"
+  },
+  {
+    "name": "ERP · HRMS",
+    "category": "MIS & Data"
+  },
+  {
+    "name": "KPI Dashboards & MIS Reports",
+    "category": "MIS & Data"
+  },
+  {
+    "name": "SQL",
+    "category": "MIS & Data"
+  },
+  {
+    "name": "Excel",
+    "category": "MIS & Data"
+  },
+  {
+    "name": "IT Governance · SOPs",
+    "category": "Leadership"
+  },
+  {
+    "name": "Vendor & IT Asset Management",
+    "category": "Leadership"
+  },
+  {
+    "name": "Training & Public Speaking",
+    "category": "Leadership"
+  }
+]

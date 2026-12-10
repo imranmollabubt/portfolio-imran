@@ -1,0 +1,133 @@
+{
+  "profile": {
+    "name": "Imran Molla",
+    "eyebrow": "IT Infrastructure · MIS · Networking · Trainer",
+    "title": "Assistant Manager, MIS at ACI Formulations PLC",
+    "tagline": "I build reliable IT infrastructure, MIS and digital tools that keep organisations running.",
+    "shortBio": "9+ years across manufacturing, NGO and corporate IT: networks, servers, ERP, KPI dashboards and the people who use them.",
+    "bio": "I'm an IT Infrastructure and MIS professional with 9+ years of experience across manufacturing, NGO and corporate organisations. Today I'm Assistant Manager, MIS at ACI Formulations PLC, where I lead MIS reporting and KPI dashboards, ERP and HRMS, Microsoft 365, servers, NAS storage, LAN/WAN and CCTV.\n\nI'm hands-on with Cisco and MikroTik networking (CCNA, MTCNA, MTCRE), Windows Server, Active Directory, Hyper-V and Azure, backup and disaster recovery, and IT security. Outside work I build my own tools, including an IT Operations platform and an AI face-recognition attendance system, and I train people on IT and AI.",
+    "location": "Dhaka, Bangladesh",
+    "availability": "Open to opportunities",
+    "photo": "/uploads/imran-molla.jpg",
+    "cv": "",
+    "email": ""
+  },
+  "stats": [
+    {
+      "value": "9+",
+      "label": "Years in IT"
+    },
+    {
+      "value": "6",
+      "label": "Organisations served"
+    },
+    {
+      "value": "130+",
+      "label": "End users supported"
+    },
+    {
+      "value": "9",
+      "label": "Certifications & trainings"
+    }
+  ],
+  "expertise": [
+    {
+      "title": "Networking",
+      "text": "Cisco and MikroTik design and operations (CCNA, MTCNA, MTCRE): LAN, WAN, Wi-Fi, VLANs, routing and VPN."
+    },
+    {
+      "title": "Systems & Cloud",
+      "text": "Windows Server, Active Directory, Hyper-V, Microsoft 365 and Azure (AZ-104 trained)."
+    },
+    {
+      "title": "MIS & Data",
+      "text": "ERP and HRMS support, KPI dashboards and management reports that leaders actually use."
+    },
+    {
+      "title": "Security & Continuity",
+      "text": "Synology NAS backup, disaster recovery, CCTV, access control, MFA and security policy."
+    }
+  ],
+  "socials": [
+    {
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/imranmolla"
+    },
+    {
+      "platform": "github",
+      "label": "GitHub",
+      "url": "https://github.com/imranmollabubt"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/",
+      "enabled": true
+    },
+    {
+      "label": "About",
+      "href": "/about/",
+      "enabled": true
+    },
+    {
+      "label": "Projects",
+      "href": "/projects/",
+      "enabled": true
+    },
+    {
+      "label": "Insights",
+      "href": "/insights/",
+      "enabled": true
+    },
+    {
+      "label": "Services",
+      "href": "/services/",
+      "enabled": true
+    },
+    {
+      "label": "Learning",
+      "href": "/learning/",
+      "enabled": true
+    },
+    {
+      "label": "Gallery",
+      "href": "/gallery/",
+      "enabled": true
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/",
+      "enabled": true
+    }
+  ],
+  "contact": {
+    "intro": "Have a role, a project or a training in mind? Send a message and I'll reply within two working days.",
+    "web3formsKey": "",
+    "whatsapp": "",
+    "enquiryTypes": [
+      "Job opportunity",
+      "IT consulting",
+      "Training or workshop",
+      "Speaking",
+      "General"
+    ]
+  },
+  "theme": {
+    "accent": "#0f5fa6",
+    "defaultMode": "light"
+  },
+  "seo": {
+    "title": "Imran Molla | IT Infrastructure & MIS Professional",
+    "description": "Imran Molla: IT Infrastructure & MIS professional with 9+ years' experience in networking (CCNA, MTCRE), servers, ERP, KPI dashboards and digital transformation. Dhaka, Bangladesh.",
+    "ogImage": "/uploads/imran-molla.jpg"
+  },
+  "analytics": {
+    "goatcounter": ""
+  },
+  "footer": {
+    "text": "IT infrastructure, MIS and practical technology for Bangladeshi organisations.",
+    "copyright": "Imran Molla. All rights reserved."
+  }
+}

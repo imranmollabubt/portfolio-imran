@@ -1,0 +1,25 @@
+{
+  "title": "Turnstile Access Control",
+  "slug": "turnstile",
+  "status": "Deployed",
+  "featured": false,
+  "order": 3,
+  "summary": "Tripod turnstile gates integrated with visitor and attendance software for secure, automated entry tracking at the factory site (ACI Formulations, Oct 2025).",
+  "problem": "Manual gate entry made it hard to know who was on site and to keep attendance accurate.",
+  "role": "Project lead",
+  "stack": [
+    "Access Control",
+    "Visitor Management",
+    "Attendance Software",
+    "Networking"
+  ],
+  "results": "",
+  "cover": "",
+  "githubUrl": "",
+  "liveUrl": "",
+  "videoUrl": "",
+  "type": "Infrastructure",
+  "metrics": [],
+  "gallery": [],
+  "body": ""
+}

@@ -1,0 +1,315 @@
+# Admin panel for Pages CMS (https://app.pagescms.org).
+# Sign in with GitHub, open this repo, edit, and click Save.
+# Every save updates the live site automatically in about 1–2 minutes.
+
+media:
+  - name: images
+    label: Images
+    input: public/uploads
+    output: /uploads
+    categories: [image]
+    rename: safe
+    maxsize: 8MB
+  - name: files
+    label: Files (CV, PDFs, slides)
+    input: public/files
+    output: /files
+    categories: [document]
+    rename: safe
+    maxsize: 15MB
+
+content:
+  # ============================================================== BLOG
+  - name: posts
+    label: ✍️ Insights (blog posts)
+    type: collection
+    path: content/posts
+    format: yaml-frontmatter
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, category, draft]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Publish date, type: date, required: true }
+      - name: category
+        label: Category
+        type: select
+        options:
+          creatable: true
+          values: [Networking, MikroTik, Windows Server & AD, Cloud, ERP & MIS, AI Tools, Security, Career, General]
+      - { name: summary, label: Short summary, type: text, description: "One or two sentences shown in lists and on Google." }
+      - { name: cover, label: Cover image (optional), type: image, options: { media: images } }
+      - { name: tags, label: Tags (optional), type: string, list: true }
+      - { name: featured, label: Featured, type: boolean }
+      - { name: draft, label: Hide (draft), type: boolean, description: "Tick to keep the post off the site while you work on it." }
+      - name: body
+        label: Article
+        type: rich-text
+        options: { media: images }
+
+  # ============================================================== PROJECTS
+  - name: projects
+    label: 🚀 Projects & tools
+    type: collection
+    path: content/projects
+    format: json
+    filename: "{fields.slug}.json"
+    view:
+      fields: [title, type, status, featured]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: slug, label: Web address name, type: string, required: true, description: "lowercase-with-dashes, e.g. face-id. Becomes /projects/face-id" }
+      - name: type
+        label: Type
+        type: select
+        options: { creatable: true, values: [Tool, Infrastructure, Course, Experiment] }
+      - { name: status, label: Status, type: string, description: "e.g. Deployed, Completed, In development" }
+      - { name: featured, label: Show on home page, type: boolean }
+      - { name: order, label: Order (1 = first), type: number }
+      - { name: draft, label: Hide (draft), type: boolean }
+      - { name: summary, label: Short summary, type: text }
+      - { name: cover, label: Cover image, type: image, options: { media: images } }
+      - { name: problem, label: The challenge, type: text }
+      - { name: body, label: Full write-up (what I built, how), type: rich-text, options: { media: images } }
+      - { name: results, label: Results, type: text }
+      - name: metrics
+        label: Results in numbers
+        type: object
+        list: true
+        description: 'e.g. value "80%" with label "less time on attendance"'
+        fields:
+          - { name: value, label: Number, type: string }
+          - { name: label, label: Label, type: string }
+      - { name: role, label: My role, type: string }
+      - { name: stack, label: Tools & technology, type: string, list: true }
+      - name: gallery
+        label: Screenshots
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Image, type: image, options: { media: images } }
+          - { name: caption, label: Caption, type: string }
+      - { name: liveUrl, label: Live demo link, type: string }
+      - { name: githubUrl, label: GitHub link, type: string }
+      - { name: videoUrl, label: Video link (YouTube), type: string }
+
+  # ============================================================== GALLERY
+  - name: gallery
+    label: 📷 Gallery albums
+    type: collection
+    path: content/gallery
+    format: json
+    filename: "{primary}.json"
+    view:
+      fields: [title, date]
+    fields:
+      - { name: title, label: Album title, type: string, required: true }
+      - { name: date, label: Date, type: date }
+      - { name: description, label: Description, type: text }
+      - { name: draft, label: Hide (draft), type: boolean }
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Photo, type: image, options: { media: images } }
+          - { name: caption, label: Caption, type: string }
+
+  # ============================================================== PROFILE
+  - name: settings
+    label: 👤 Profile & site settings
+    type: file
+    path: content/settings.json
+    fields:
+      - name: profile
+        label: Profile
+        type: object
+        fields:
+          - { name: name, label: Full name, type: string, required: true }
+          - { name: eyebrow, label: Small line above your name, type: string, description: "e.g. IT Infrastructure · MIS · Networking · Trainer" }
+          - { name: title, label: Current job title, type: string }
+          - { name: tagline, label: One-line statement, type: text, description: "The big sentence under your name." }
+          - { name: shortBio, label: Short intro (home page), type: text }
+          - { name: bio, label: About me (full story), type: rich-text }
+          - { name: location, label: Location, type: string }
+          - { name: availability, label: Status badge, type: string, description: "e.g. Open to opportunities. Leave empty to hide." }
+          - { name: photo, label: Profile photo, type: image, options: { media: images } }
+          - { name: cv, label: CV (PDF), type: file, options: { media: files }, description: "Adds a Download CV button to the header and About page." }
+      - name: stats
+        label: Key numbers (home page)
+        type: object
+        list: true
+        fields:
+          - { name: value, label: Number, type: string, description: "e.g. 9+" }
+          - { name: label, label: Label, type: string }
+      - name: expertise
+        label: Areas of expertise (home page)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Description, type: text }
+      - name: socials
+        label: Social links
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.label}"
+        fields:
+          - name: platform
+            label: Icon
+            type: select
+            options: { values: [linkedin, github, facebook, youtube, x, instagram, bdjobs, email, link] }
+          - { name: label, label: Label, type: string }
+          - { name: url, label: URL, type: string }
+      - name: nav
+        label: Menu
+        type: object
+        description: Drag to reorder. Untick "Show" to hide a page from the menu.
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.label}"
+        fields:
+          - { name: label, label: Label, type: string }
+          - name: href
+            label: Page
+            type: select
+            options: { values: [/, /about/, /projects/, /insights/, /services/, /learning/, /gallery/, /contact/] }
+          - { name: enabled, label: Show, type: boolean, default: true }
+      - name: contact
+        label: Contact form
+        type: object
+        fields:
+          - { name: intro, label: Intro text, type: text }
+          - name: web3formsKey
+            label: Web3Forms access key
+            type: string
+            description: "Free: go to web3forms.com, enter the email where you want messages, and paste the key you receive here. Your email stays private."
+          - { name: whatsapp, label: WhatsApp number (optional), type: string, description: "With country code, e.g. 8801XXXXXXXXX. Leave empty to hide." }
+          - { name: enquiryTypes, label: Enquiry types, type: string, list: true }
+      - name: theme
+        label: Look
+        type: object
+        fields:
+          - { name: accent, label: Accent colour, type: string, description: "Hex colour, e.g. #0f5fa6 (blue), #0f766e (teal), #7c3aed (purple)" }
+          - name: defaultMode
+            label: Default mode
+            type: select
+            options: { values: [light, dark] }
+      - name: seo
+        label: Google & sharing
+        type: object
+        fields:
+          - { name: title, label: Site title, type: string }
+          - { name: description, label: Description, type: text }
+          - { name: ogImage, label: Share image (1200×630), type: image, options: { media: images } }
+      - name: analytics
+        label: Visitor statistics (optional)
+        type: object
+        fields:
+          - { name: goatcounter, label: GoatCounter code, type: string, description: "Free, cookie-free stats. Sign up at goatcounter.com and enter your code (the part before .goatcounter.com)." }
+      - name: footer
+        label: Footer
+        type: object
+        fields:
+          - { name: text, label: Footer line, type: string }
+          - { name: copyright, label: Copyright, type: string }
+
+  # ============================================================== ABOUT PAGE
+  - name: experience
+    label: 💼 Experience & education
+    type: file
+    path: content/experience.json
+    list: true
+    fields:
+      - name: type
+        label: Type
+        type: select
+        options: { values: [work, education] }
+      - { name: title, label: Job title / degree, type: string, required: true }
+      - { name: organization, label: Company / school, type: string }
+      - { name: location, label: Location, type: string }
+      - { name: start, label: Start (e.g. Jul 2024), type: string }
+      - { name: end, label: End (e.g. Present), type: string }
+      - { name: description, label: Description, type: text, description: "Start a line with • to make it a bullet point." }
+
+  - name: skills
+    label: 🧰 Skills
+    type: file
+    path: content/skills.json
+    list: true
+    fields:
+      - { name: name, label: Skill, type: string, required: true }
+      - { name: category, label: Group, type: string, description: "Skills with the same group are shown together." }
+
+  - name: achievements
+    label: 🏅 Certifications & achievements
+    type: file
+    path: content/achievements.json
+    list: true
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: issuer, label: Issuer, type: string }
+      - { name: date, label: Year, type: string }
+      - { name: description, label: Description, type: text }
+      - { name: link, label: Credential link (optional), type: string, description: "e.g. your Credly or Cisco verification URL" }
+      - { name: image, label: Certificate image (optional), type: image, options: { media: images } }
+
+  - name: testimonials
+    label: 💬 Testimonials
+    type: file
+    path: content/testimonials.json
+    list: true
+    fields:
+      - { name: quote, label: Quote, type: text, required: true }
+      - { name: name, label: Name, type: string }
+      - { name: role, label: Role & company, type: string }
+      - { name: photo, label: Photo (optional), type: image, options: { media: images } }
+
+  # ============================================================== OTHER PAGES
+  - name: services
+    label: 🛠 Services
+    type: file
+    path: content/services.json
+    list: true
+    fields:
+      - { name: title, label: Service, type: string, required: true }
+      - { name: summary, label: Summary, type: text }
+      - { name: includes, label: What's included, type: string, list: true }
+      - name: icon
+        label: Icon
+        type: select
+        options: { values: [server, network, chart, teach, shield, code] }
+
+  - name: learning
+    label: 🎓 Learning (courses, workshops, videos)
+    type: file
+    path: content/learning.json
+    list: true
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - name: type
+        label: Type
+        type: select
+        options: { creatable: true, values: [Course, Workshop, Training delivered, Video, Slides, Guide] }
+      - { name: date, label: Date, type: string }
+      - { name: description, label: Description, type: text }
+      - { name: link, label: Link (YouTube, slides, PDF…), type: string }
+      - { name: image, label: Image (optional), type: image, options: { media: images } }
+
+  - name: privacy
+    label: 🔒 Privacy policy
+    type: file
+    path: content/privacy.md
+    format: yaml-frontmatter
+    fields:
+      - { name: title, label: Title, type: string }
+      - { name: updated, label: Last updated, type: date }
+      - { name: body, label: Text, type: rich-text }

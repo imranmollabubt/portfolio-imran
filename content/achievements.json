@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Cisco Certified Network Associate (CCNA)",
+    "issuer": "Cisco",
+    "date": "2023",
+    "image": "",
+    "link": "",
+    "description": "Passed the CCNA exam. Credential ID CSCO14427121."
+  },
+  {
+    "title": "Promoted to Assistant Manager, MIS",
+    "issuer": "ACI Formulations PLC",
+    "date": "2026",
+    "image": "",
+    "link": "",
+    "description": "Promoted from Factory MIS Lead after two years of delivery."
+  },
+  {
+    "title": "Microsoft Azure Administrator (AZ-104) Training",
+    "issuer": "CSL Training",
+    "date": "2026",
+    "image": "",
+    "link": "",
+    "description": "40 hours: networking, VMs, storage, backup, high availability and disaster recovery on Azure."
+  },
+  {
+    "title": "MTCRE: MikroTik Certified Routing Engineer",
+    "issuer": "MikroTik",
+    "date": "2022",
+    "image": "",
+    "link": "",
+    "description": "Advanced MikroTik routing."
+  },
+  {
+    "title": "MTCNA: MikroTik Certified Network Associate",
+    "issuer": "MikroTik",
+    "date": "2019",
+    "image": "",
+    "link": "",
+    "description": "Credential ID 1902NA2241."
+  },
+  {
+    "title": "AWS Cloud Technical Essentials",
+    "issuer": "AWS",
+    "date": "",
+    "image": "",
+    "link": "",
+    "description": "Completed the AWS Cloud Technical Essentials course."
+  },
+  {
+    "title": "Windows Server 2016",
+    "issuer": "PeopleNTech Institute",
+    "date": "2021",
+    "image": "",
+    "link": "",
+    "description": "3-month training: Hyper-V, storage, containers, DNS, DHCP and IPAM."
+  },
+  {
+    "title": "BSc in Computer Science & Engineering",
+    "issuer": "BUBT",
+    "date": "2017",
+    "image": "",
+    "link": "",
+    "description": "Bachelor of Science in CSE."
+  }
+]

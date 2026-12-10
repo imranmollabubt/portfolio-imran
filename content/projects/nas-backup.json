@@ -1,0 +1,25 @@
+{
+  "title": "Centralized Storage & Backup on Synology NAS",
+  "slug": "nas-backup",
+  "status": "Deployed",
+  "featured": false,
+  "order": 4,
+  "summary": "Consolidated company file storage onto a secure, centrally managed Synology NAS with scheduled backups, access controls and fast file recovery (ACI Formulations).",
+  "problem": "Files were scattered across PCs with no reliable backup or access control.",
+  "role": "Design and implementation",
+  "stack": [
+    "Synology NAS",
+    "Backup / DR",
+    "Active Directory",
+    "Access Control"
+  ],
+  "results": "",
+  "cover": "",
+  "githubUrl": "",
+  "liveUrl": "",
+  "videoUrl": "",
+  "type": "Infrastructure",
+  "metrics": [],
+  "gallery": [],
+  "body": ""
+}

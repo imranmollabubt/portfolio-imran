@@ -1,0 +1,65 @@
+[
+  {
+    "type": "work",
+    "title": "Assistant Manager, MIS",
+    "organization": "ACI Formulations PLC",
+    "location": "Sreepur, Gazipur",
+    "start": "Jul 2026",
+    "end": "Present",
+    "description": "Lead management information systems and the IT infrastructure behind them for a manufacturing operation.\n• MIS reports, KPI dashboards and data analysis for senior management\n• ERP, HRMS and business application support with database security, backup and recovery\n• Servers, NAS storage, LAN/WAN/Wi-Fi, Microsoft 365 identities and access\n• Digital transformation and automation with every department\n• Security patching, endpoint protection, SOPs and vendor management"
+  },
+  {
+    "type": "work",
+    "title": "Senior Officer, MIS (Factory MIS Lead)",
+    "organization": "ACI Formulations PLC",
+    "location": "Gazipur",
+    "start": "Jul 2024",
+    "end": "Jun 2026",
+    "description": "• Led factory MIS with recurring management, dashboard and KPI reporting\n• Kept ERP, HRMS and databases accurate and recoverable\n• Administered Cisco, MikroTik, Windows servers, Synology NAS, Microsoft 365 and CCTV\n• Delivered a centralized Synology NAS backup platform and a turnstile access-control system (Oct 2025)\n• Promoted to Assistant Manager, MIS"
+  },
+  {
+    "type": "work",
+    "title": "Officer - IT",
+    "organization": "Educo Bangladesh",
+    "location": "Dhaka",
+    "start": "Jun 2022",
+    "end": "Jun 2024",
+    "description": "IT operations, governance and continuity for an international child-rights organization.\n• Led Microsoft 365 adoption (Teams, SharePoint, OneDrive, Outlook)\n• Strengthened security with MFA, antivirus and compliance policies\n• Designed backup and disaster-recovery plans\n• Owned the IT asset lifecycle, vendors, policies, budgeting and audits\n• Ran user training and security-awareness sessions"
+  },
+  {
+    "type": "work",
+    "title": "Instructor, IT & Networking",
+    "organization": "BRAC Institute of Skills Development (BRAC-ISD)",
+    "location": "Uttara, Dhaka",
+    "start": "Mar 2021",
+    "end": "May 2022",
+    "description": "• Designed and taught hands-on IT and networking courses to BTEB standards\n• Built learning-center networks with MikroTik and Cisco\n• Installed and maintained CCTV and attendance systems; L1–L3 support\n• Trained teaching staff and mentored students"
+  },
+  {
+    "type": "work",
+    "title": "IT Coordination Engineer",
+    "organization": "Standard Group",
+    "location": "Hemayetpur, Savar",
+    "start": "Jun 2019",
+    "end": "Mar 2021",
+    "description": "• Supported 130+ users, 80+ email users, 100+ IP cameras and 130+ IP phones\n• Active Directory, network, printers and access-control systems\n• Ran the IT helpdesk ticketing process and trained support engineers\n• Led IT projects and capacity planning"
+  },
+  {
+    "type": "work",
+    "title": "Executive, IT & R&D",
+    "organization": "Rvera ParkCity",
+    "location": "Dhanmondi, Dhaka",
+    "start": "May 2017",
+    "end": "May 2019",
+    "description": "Managed the company's complete IT infrastructure.\n• MikroTik routers, switches, servers and end-user devices\n• Backups, antivirus, user accounts, email and the company website (cPanel)\n• PABX and NVR surveillance, licensing, IT inventory and procurement\n• Contributed to ERP, MIS and database implementation projects"
+  },
+  {
+    "type": "education",
+    "title": "BSc in Computer Science & Engineering",
+    "organization": "Bangladesh University of Business & Technology (BUBT)",
+    "location": "Dhaka",
+    "start": "2013",
+    "end": "2017",
+    "description": "Final-year project: Student Information System built in C#. Organized campus events and the departmental farewell program."
+  }
+]
