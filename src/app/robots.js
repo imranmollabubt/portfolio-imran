@@ -1,6 +1,5 @@
-export const dynamic = "force-static";
+import { siteUrl } from "@/lib/site";
 
 export default function robots() {
-  const site = (process.env.NEXT_PUBLIC_SITE_URL || "").replace(/\/$/, "");
-  return { rules: { userAgent: "*", allow: "/" }, sitemap: `${site}/sitemap.xml` };
+  return { rules: { userAgent: "*", allow: "/", disallow: ["/admin/"] }, sitemap: `${siteUrl()}/sitemap.xml` };
 }

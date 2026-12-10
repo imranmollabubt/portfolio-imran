@@ -1,13 +1,18 @@
 import Link from "next/link";
 import SocialIcon from "./SocialIcon";
 import Icon from "./Icon";
-import { asset } from "@/lib/asset";
+import Newsletter from "./Newsletter";
 
 export default function Footer({ settings }) {
   const { profile, socials, nav, footer } = settings;
   const year = new Date().getFullYear();
   return (
     <footer className="site-footer">
+      {settings.features?.newsletter ? (
+        <div className="container">
+          <Newsletter />
+        </div>
+      ) : null}
       <div className="container footer-grid">
         <div>
           <p className="footer-name">{profile.name}</p>
@@ -45,7 +50,7 @@ export default function Footer({ settings }) {
               <Link href="/contact/">Send a message</Link>
             </li>
             <li>
-              <a href={asset("/rss.xml")}>
+              <a href="/rss.xml">
                 <Icon name="rss" className="icon icon-inline" /> RSS feed
               </a>
             </li>

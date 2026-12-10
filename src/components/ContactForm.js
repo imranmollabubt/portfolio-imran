@@ -1,7 +1,9 @@
 "use client";
 import { useState } from "react";
+import { browserClient } from "@/lib/supabase/browser";
 
-// Sends the message to your inbox through Web3Forms (free). Your email address is never shown on the site.
+// Saves the message to the admin inbox (/admin/messages). If a Web3Forms key is set,
+// it is also emailed to you. Your email address is never shown on the site.
 export default function ContactForm({ accessKey, types = [], name }) {
   const [state, setState] = useState("idle");
   const [error, setError] = useState("");
@@ -11,28 +13,41 @@ export default function ContactForm({ accessKey, types = [], name }) {
     const form = e.currentTarget;
     const data = Object.fromEntries(new FormData(form));
     if (data.botcheck) return;
-    if (!accessKey) {
+    const sb = browserClient();
+    if (!sb && !accessKey) {
       setState("error");
       setError("The contact form isn't connected yet. Please reach out on LinkedIn instead.");
       return;
     }
     setState("sending");
     try {
-      const res = await fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          access_key: accessKey,
-          subject: `[${data.type}] ${data.subject || "New message from your website"}`,
-          from_name: `${name} website`,
-          name: data.name,
-          email: data.email,
-          enquiry_type: data.type,
-          message: data.message,
-        }),
-      });
-      const json = await res.json();
-      if (!json.success) throw new Error(json.message || "Sending failed");
+      if (sb) {
+        const { error: dbError } = await sb.from("messages").insert({
+          name: data.name.trim(),
+          email: data.email.trim(),
+          enquiry_type: data.type || "General",
+          subject: (data.subject || "").trim(),
+          body: data.message.trim(),
+        });
+        if (dbError) throw dbError;
+      }
+      if (accessKey) {
+        const res = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            access_key: accessKey,
+            subject: `[${data.type}] ${data.subject || "New message from your website"}`,
+            from_name: `${name} website`,
+            name: data.name,
+            email: data.email,
+            enquiry_type: data.type,
+            message: data.message,
+          }),
+        });
+        const json = await res.json().catch(() => ({}));
+        if (!sb && !json.success) throw new Error(json.message || "Sending failed");
+      }
       setState("sent");
       form.reset();
     } catch (err) {

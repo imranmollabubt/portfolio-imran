@@ -3,6 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import Icon from "./Icon";
+import SearchPalette from "./SearchPalette";
 
 function ThemeToggle() {
   const [mode, setMode] = useState(null);
@@ -63,6 +64,7 @@ export default function Header({ name, nav, cv }) {
           </ul>
         </nav>
         <div className="header-actions">
+          <SearchPalette />
           {cv ? (
             <a href={cv} className="btn btn-small btn-outline hide-sm" target="_blank" rel="noopener">
               <Icon name="download" /> CV
