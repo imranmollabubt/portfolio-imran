@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { useRouter } from "next/navigation";
 import { asset } from "@/lib/asset";
 import Icon from "./Icon";
@@ -80,7 +81,7 @@ export default function SearchPalette() {
         <span className="hide-md">Search</span>
         <kbd className="hide-md">Ctrl K</kbd>
       </button>
-      {open ? (
+      {open ? createPortal(
         <div className="palette-backdrop" onClick={() => setOpen(false)}>
           <div className="palette" role="dialog" aria-modal="true" aria-label="Search" onClick={(e) => e.stopPropagation()}>
             <label className="palette-input">
@@ -110,7 +111,8 @@ export default function SearchPalette() {
               {!results.length ? <li className="palette-empty muted">No results for “{q}”.</li> : null}
             </ul>
           </div>
-        </div>
+        </div>,
+        document.body
       ) : null}
     </>
   );
