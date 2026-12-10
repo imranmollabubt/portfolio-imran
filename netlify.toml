@@ -1,0 +1,7 @@
+# Netlify builds and hosts the site (Next.js support is automatic).
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "22"
+  NEXT_TELEMETRY_DISABLED = "1"

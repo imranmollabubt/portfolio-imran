@@ -269,6 +269,7 @@ grant execute on function public.track_view(text, text) to anon, authenticated;
 grant execute on function public.like_post(text) to anon, authenticated;
 grant execute on function public.subscribe(text) to anon, authenticated;
 grant execute on function public.admin_exists() to anon, authenticated;
+grant execute on function public.is_admin() to anon, authenticated;
 grant execute on function public.claim_admin() to authenticated;
 grant execute on function public.views_by_day(integer) to authenticated;
 grant execute on function public.top_pages(integer, integer) to authenticated;
