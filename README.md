@@ -9,6 +9,8 @@ A fully dynamic personal website: blog, project case studies, gallery, services,
 
 ## Your admin dashboard
 
+📘 **Step-by-step editing guide: [GUIDE.md](GUIDE.md)**
+
 Go to **https://imranmolla.netlify.app/admin/**
 
 **First time only:** choose *Create the first admin account*, enter your email and a password, then confirm the email Supabase sends you. The first account becomes the only admin; after that nobody else can claim admin.
